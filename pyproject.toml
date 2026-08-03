@@ -13,6 +13,9 @@ dependencies = [
     "fastapi",
     "uvicorn[standard]",
     "pydantic-settings",
+    "langchain",
+    "langchain-text-splitters",
+    "pypdf",
 ]
 
 [project.optional-dependencies]

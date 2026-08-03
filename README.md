@@ -524,6 +524,61 @@ The README describes the target Stage 1 architecture. Features marked as planned
 
 ---
 
+---
+
+## User Journey
+
+```text
+PDF
+ │
+ ▼
+Read every page
+ │
+ ▼
+Extract text
+ │
+ ▼
+Clean text
+ │
+ ▼
+Split into chunks
+ │
+ ▼
+Generate embeddings
+ │
+ ▼
+Store in Qdrant
+
+```
+
+---
+
+## Future Vision
+
+```text
+                User
+                  │
+                  ▼
+             FastAPI
+                  │
+                  ▼
+           Question Router
+                  │
+      ┌───────────┴───────────┐
+      ▼                       ▼
+
+Tax Knowledge RAG Future AI Agents
+│ │
+▼ ▼
+Qdrant Tax Calculator
+│ Document Analyzer
+▼ Filing Assistant
+Ollama Workflow Agent
+
+```
+
+---
+
 ## Responsible Use
 
 Tax rules can change and may depend on jurisdiction, taxpayer status, transaction details, dates, treaties, administrative guidance, and legal interpretation.

@@ -1,13 +1,8 @@
 from fastapi import FastAPI
 
 from tax_accountant_ai.api.health import router as health_router
-
 from tax_accountant_ai.core.config import settings
-
-from tax_accountant_ai.core.logging import configure_logging
-
-from tax_accountant_ai.core.logging import get_logger
-
+from tax_accountant_ai.core.logging import configure_logging, get_logger
 
 
 def create_app() -> FastAPI:
