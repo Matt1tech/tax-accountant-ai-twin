@@ -1,0 +1,4 @@
+﻿VAT registration may be required when a business exceeds the applicable registration threshold.
+Businesses must keep supporting documents and tax invoices for the required retention period.
+VAT returns must be submitted according to the deadlines defined by the relevant tax authority.
+Input VAT may be claimed only when the legal requirements and supporting evidence are satisfied.

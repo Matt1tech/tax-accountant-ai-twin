@@ -2,7 +2,6 @@ from fastapi.testclient import TestClient
 
 from tax_accountant_ai.main import app
 
-
 client = TestClient(app)
 
 
