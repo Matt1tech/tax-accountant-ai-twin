@@ -15,7 +15,11 @@ dependencies = [
     "pydantic-settings",
     "langchain",
     "langchain-text-splitters",
+    "langchain-ollama",
     "pypdf",
+    "langchain-qdrant",
+    "qdrant-client",
+    "pyyaml",
 ]
 
 [project.optional-dependencies]
