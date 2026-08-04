@@ -18,8 +18,8 @@ class Settings(BaseSettings):
     ollama_chat_model: str
     ollama_embedding_model: str
 
-    qdrant_url: str
-    qdrant_collection: str
+    qdrant_path: str = "data/qdrant"
+    qdrant_collection: str = "tax_documents"
 
     langsmith_tracing: bool = False
     langsmith_api_key: str = ""
