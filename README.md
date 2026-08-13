@@ -177,12 +177,16 @@ src/
 
 ### Sprint 3.5
 
-- Dependency injection refactoring
-- Singleton application services
-- Error handling
-- Structured logging
-- Code cleanup
-- Performance improvements
+- Refactor dependency injection
+- Improve shared service lifecycle
+- Improve error handling
+- Add structured logging around RAG operations
+- Add POST /documents/ingest
+- Reuse the existing ingestion + Qdrant pipeline
+- Add upload validation and API response schema
+- Add endpoint tests
+- Test with a larger real tax PDF
+- Run full regression tests before Sprint 4
 
 ### Sprint 4
 

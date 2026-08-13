@@ -20,6 +20,7 @@ dependencies = [
     "langchain-qdrant",
     "qdrant-client",
     "pyyaml",
+    "python-multipart",
 ]
 
 [project.optional-dependencies]
